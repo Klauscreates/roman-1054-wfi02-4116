@@ -1,0 +1,128 @@
+Running physical/sed.py
+best dwarf 2800 5.0 0.15 1.39 0.149
+2800 0.15 1.39
+2600 0.1 1.41
+2400 0.0 1.8
+2300 0.0 2.17
+3000 0.15 2.51
+3200 0.15 4.18
+3400 0.15 5.97
+3600 0.15 7.56
+3800 0.15 9.26
+best giant 3000 2.5 0.05 1.02 10.176
+3000 0.05 1.02
+6000 1.7 1.3
+5800 1.65 1.36
+3200 0.0 1.36
+5600 1.55 1.41
+5400 1.45 1.47
+5200 1.35 1.55
+5000 1.25 1.63
+4800 1.15 1.75
+Running epochs/distance.py
+{
+ "reference": "2026-09-15T22:13:08.053",
+ "description": "Slopes in mas/yr anchored at Roman. Centered searches favor low motion. Not a parallax fit, limit, or posterior.",
+ "sample": 10,
+ "median_arcsec": 0.0673873414025572,
+ "selected": {
+  "nights": 9,
+  "east": 1.2820450766221656,
+  "north": 2.20158442001074,
+  "total": 2.547668254880364,
+  "shift50": 3.5444795294071607,
+  "shift100": 7.088959058814321,
+  "median_residual_mas": 54.819691831221334,
+  "max_parallax_term_mas": 0.0
+ },
+ "leave_one_out": [
+  2.3387932912477822,
+  2.804295861605884
+ ],
+ "including_failed_centered": {
+  "nights": 14,
+  "east": 0.7923238758682758,
+  "north": 3.7428707201056564,
+  "total": 3.825814730445681,
+  "shift50": 3.7013039672137227,
+  "shift100": 7.402607934427445,
+  "median_residual_mas": 63.12014595115214,
+  "max_parallax_term_mas": 0.0
+ },
+ "first_mjd": 55309.24788689,
+ "dwarf": {
+  "score": 1.3888742400196108,
+  "A1": 0.15000000000000002,
+  "pc_per_Rsun": 666.3663553999274,
+  "at_8000pc_Rsun": 12.005408038943845,
+  "at_100pc_Rsun": 0.15006760048679807
+ },
+ "giant": {
+  "score": 1.7461214091935107,
+  "A1": 1.1500000000000001,
+  "pc_per_Rsun": 1182.4951793614189,
+  "at_8000pc_Rsun": 6.765355275545587,
+  "at_100pc_Rsun": 0.08456694094431984
+ }
+}
+dwarf 0.1 0.036 66.637 3.347 1.057 66.485 67.117
+dwarf 0.15 0.082 99.955 3.045 1.443 99.727 100.675
+dwarf 0.2 0.146 133.273 2.905 1.835 132.969 134.233
+dwarf 0.143 0.075 95.56 3.071 1.391 95.342 96.248
+dwarf 0.166 0.1 110.344 2.991 1.565 110.092 111.138
+dwarf 0.181 0.12 120.875 2.947 1.689 120.6 121.746
+giant 5 0.288 5912.476 2.555 71.598 5840.545 6015.142
+giant 7 0.565 8277.466 2.553 100.16 8176.763 8421.199
+giant 10 1.153 11824.952 2.551 143.004 11681.09 12030.284
+giant 8.329 0.8 9848.682 2.552 119.136 9728.863 10019.697
+giant 9.312 1.0 11011.161 2.551 133.175 10877.199 11202.362
+giant 11.405 1.5 13485.863 2.551 163.063 13321.794 13720.036
+Running epochs/luminosity.py
+requested 2800 5.0 0.15 1.3889 666.3664 0.1501 0.0821 0.1 110.3435
+refitted 2800 5.0 0.26 1.2495 651.8457 0.1534 0.0858 0.1 107.939
+requested 4800 2.5 1.15 1.7461 1182.4952 6.7654 0.5279 1.0 11011.1608
+refitted 4800 2.5 1.15 1.7461 1182.4952 6.7654 0.5279 1.0 11011.1608
+requested 4800 3.0 1.15 1.7518 1193.754 6.7015 1.6379 1.0 6250.9867
+refitted 4800 3.0 1.15 1.7518 1193.754 6.7015 1.6379 1.0 6250.9867
+Running epochs/analyze.py
+products 306 300 Counter({'tile': 224, 'pawprint': 71, 'merged VVV': 3, 'merged PSF': 2}) low registration 0
+pawprint [(0.25, np.int64(0), np.int64(1)), (0.35, np.int64(1), np.int64(1)), (0.5, np.int64(1), np.int64(2)), (0.75, np.int64(3), np.int64(5))]
+v20180813_00085_st_cat.fits H 3868 0.278 0.191 1.78 -1.0 0.0
+v20180814_00114_st_cat.fits H 4773 0.562 0.444 1.551 1.0 0.0
+v20180814_00138_st_cat.fits J 4631 0.714 0.624 1.452 -1.0 0.0
+v20180815_00037_st_cat.fits Ks 3470 0.802 0.737 1.205 -1.0 0.0
+tile [(0.25, np.int64(0), np.int64(0)), (0.35, np.int64(0), np.int64(0)), (0.5, np.int64(1), np.int64(1)), (0.75, np.int64(3), np.int64(3))]
+v20180826_00085_st_tl_cat.fits H 605594 0.487 0.431 1.506 1.0 0.0
+v20190323_01417_st_tl_cat.fits J 754485 0.627 0.509 1.435 -1.0 0.0
+v20180906_00193_st_tl_cat.fits H 639997 0.626 0.616 1.805 1.0 0.0
+v20180813_00085_st_tl_cat.fits H 687860 0.876 0.753 1.255 1.0 0.0
+merged PSF [(0.25, np.int64(0), np.int64(0)), (0.35, np.int64(0), np.int64(0)), (0.5, np.int64(0), np.int64(0)), (0.75, np.int64(0), np.int64(0))]
+MW-BULGE-PSFPHOT-b320.fits MULTI 3202637577 1.966 1.93 4.37 None None
+MW-BULGE-PSFPHOT-b306.fits MULTI 3062265316 1.98 1.939 4.287 None None
+MW-BULGE-PSFPHOT-b306.fits MULTI 3062266273 2.061 2.172 0.884 None None
+MW-BULGE-PSFPHOT-b320.fits MULTI 3202638303 2.342 2.459 1.211 None None
+merged VVV [(0.25, np.int64(0), np.int64(0)), (0.35, np.int64(0), np.int64(0)), (0.5, np.int64(0), np.int64(0)), (0.75, np.int64(0), np.int64(0))]
+vvv_er4.2_17h55-029d09_allBands_fsc_515396075779.fits MULTI 515834210203 1.375 1.314 1.276 None None
+vvv_er4.2_17h51-028d36_allBands_fsc_515396075786.fits MULTI 515845973961 1.394 1.341 1.307 None None
+vvv_er4.2_17h55-029d09_allBands_fsc_515396075779.fits MULTI 515833810202 1.565 1.538 1.749 None None
+vvv_er4.2_17h51-028d36_allBands_fsc_515396075786.fits MULTI 515845973955 2.253 2.206 1.212 None None
+Running epochs/matches.py
+{'main': {'sources': 15, 'sources_with_epochs': 15, 'nearest_source': np.float64(1.6851187378970751), 'rows': 1324, 'nearest_epoch': np.float64(1.3926353188082574), 'raw25': np.int64(0), 'distinct25': 0, 'distinct35': 0, 'unshared35': 0}, 'reject': {'sources': 169, 'sources_with_epochs': 169, 'nearest_source': np.float64(0.5752153956477242), 'rows': 5384, 'nearest_epoch': np.float64(0.10976472370572832), 'raw25': np.int64(8), 'distinct25': np.int64(3), 'distinct35': np.int64(8), 'unshared35': np.int64(2)}, 'lists': {'tables': 295, 'rows': 81065, 'min_refs': 23, 'nights': 158, 'start': '2009-10-24T00:05:58.087', 'end': '2019-09-05T02:29:30.403', 'names': 264, 'bands': Counter({'Ks': 231, 'J': 31, 'H': 18, 'Y': 8, 'Z': 7}), 'products': Counter({'tile': 224, 'pawprint': 71}), 'med68': np.float64(0.06546312939817724), 'test': {'raw_sep': [0, 1, 2], 'registered_sep': [1, 1, 3], 'comoving_sep': [2, 5, 11]}}, 'VVV_CAT_V2': {'sources': 10, 'nearest': np.float64(1.5177583604687015)}, 'VVV_bandMergedSourceCat_V3': {'sources': 29, 'nearest': np.float64(1.3746985967196985)}}
+Running epochs/wider.py
+{'requested': 76, 'dates': 76, 'first': '2011-05-18', 'last': '2018-08-29', 'fixed': 42, 'co': 0, 'controls_median': np.float64(0.0), 'controls_max': np.int64(6), 'max_angle': np.int64(180), 'control_hits': np.int64(12), 'control_n': 2508, 'median_reg': np.float64(0.03830728456316036), 'min_refs': 275, 'max_reg': 0.06536272255268812, 'hits35': 43, 'best': 43, 'maxima': [[-6, -4], [-10, -2], [-8, -2], [-6, -2], [-4, -2], [-10, 0], [-8, 0], [-6, 0], [-8, 2], [-6, 2]], 'best_50_80': 0, 'vector_units': 'mas/year, no parallax, 2 mas/yr grid in each direction. Count-only comparison at 0.25 arcsec. Control angles correlated.', 'median_refined_offset_arcsec': np.float64(0.10916572950627904)}
+Running epochs/stress.py
+{'accepted': 34, 'median_as': np.float64(0.08792787291166496), 'fixed_unmasked': 42, 'co_unmasked': 0, 'slope': {'nights': 34, 'east': np.float64(1.576853635000784), 'north': np.float64(4.153561226199982), 'total': np.float64(4.4428074734346845), 'shift50': np.float64(3.654120878266144), 'shift100': np.float64(7.308241756532288), 'median_residual_mas': np.float64(61.61325698246884), 'max_parallax_term_mas': np.float64(0.0)}, 'control_pass': 5, 'max_angle_count': np.int64(4), 'detectors': Counter({'DET1.CHIP12': 18, 'DET1.CHIP9': 16}), 'by_year': Counter({'2012': 16, '2013': 9, '2014': 5, '2011': 3, '2018': 1})}
+Running epochs/extra.py
+decaps 213 [0.014996333410984164, 0.00983548371985421] 0.05068986955938987 0.9166464219738778 5152804069013118195 0.2746935769343074 0.2796870492594774 2.2703355189034258
+gps 149 [-0.0048885622589285305, -0.03575423859793503] 0.06682836253569933 2.826928597238437 438896131086 1.3535815775710747 1.3730661256967067 None
+[(100, 0, 42), (100, 1.5, 42), (100, 3, 43), (100, 5, 42), (100, 8, 29), (100, 10, 19), (100, 15, 4), (100, 20, 1), (100, 25, 0), (100, 30, 0), (100, 35, 0), (8000, 0, 42), (8000, 1.5, 42), (8000, 3, 42), (8000, 5, 42), (8000, 8, 42), (8000, 10, 42), (8000, 15, 42), (8000, 20, 42), (8000, 25, 42), (8000, 30, 42), (8000, 35, 42), (8000, 50, 42), (8000, 100, 42), (8000, 150, 42), (8000, 200, 43)]
+[(100, 0, 42), (100, 1.5, 42), (100, 3, 43), (100, 5, 42), (100, 8, 29), (100, 10, 19), (100, 15, 4), (100, 20, 1), (100, 25, 0), (100, 30, 0), (100, 35, 2), (8000, 0, 42), (8000, 1.5, 42), (8000, 3, 42), (8000, 5, 42), (8000, 8, 42), (8000, 10, 42), (8000, 15, 42), (8000, 20, 42), (8000, 25, 42), (8000, 30, 42), (8000, 35, 42), (8000, 50, 42), (8000, 100, 42), (8000, 150, 42), (8000, 200, 43)]
+Running epochs/frames.py
+2010-09-12 Ks False 0.264 0.098
+2011-09-22 Ks False 0.14 0.196
+2012-08-02 Ks False 1.193 0.187
+2018-08-14 H False 0.513 0.175
+2018-08-12 J False 0.651 0.742
+2011-08-15 Y False 0.539 0.094
+Running epochs/chart.py
+VERIFIED: photometry scales, original list counts, VIRAC2 assignments, external queries, image peak counts, trial motions.

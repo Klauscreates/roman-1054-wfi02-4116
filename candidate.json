@@ -1,0 +1,197 @@
+{
+  "id": "Roman-1054-WFI02-4116",
+  "identifier_scope": "Local detection identifier",
+  "status": "candidate",
+  "classification": "Possible separate infrared field source",
+  "catalog_id": null,
+  "distance_pc": null,
+  "confirmed": false,
+  "provenance": "Roman program 1054, WFI02",
+  "reference": {
+    "target": "WFI02 #4116",
+    "primary": "HD 162720",
+    "icrs_deg": [
+      268.4181806278583,
+      -28.857409715967396
+    ],
+    "t0_utc": "2026-09-15T22:13:08.053",
+    "primary_dr3": "4056608125991017728",
+    "plan": [
+      "Measure early-read flux ratios relative to calibrated local standards. Check masks, subtraction dependence, matched apertures, calibration, and reject inadequate bands. Explore temperature-extinction degeneracy.",
+      "Predict relative sky motion, radial separation and position angle for co-motion and a stationary contaminant including parallax. Check existing epoch baseline.",
+      "Search image footprints over both motion hypotheses. Confirm usable pixels before claiming recovery."
+    ],
+    "limits": "No classification or distance from counts alone. No inferred non-detection from inaccessible data."
+  },
+  "tests": {
+    "additional_nights": {
+      "requested": 76,
+      "dates": 76,
+      "first": "2011-05-18",
+      "last": "2018-08-29",
+      "fixed": 42,
+      "co": 0,
+      "controls_median": 0.0,
+      "controls_max": 6,
+      "max_angle": 180,
+      "control_hits": 12,
+      "control_n": 2508,
+      "median_reg": 0.03830728456316036,
+      "min_refs": 275,
+      "max_reg": 0.06536272255268812,
+      "hits35": 43,
+      "best": 43,
+      "maxima": [
+        [
+          -6,
+          -4
+        ],
+        [
+          -10,
+          -2
+        ],
+        [
+          -8,
+          -2
+        ],
+        [
+          -6,
+          -2
+        ],
+        [
+          -4,
+          -2
+        ],
+        [
+          -10,
+          0
+        ],
+        [
+          -8,
+          0
+        ],
+        [
+          -6,
+          0
+        ],
+        [
+          -8,
+          2
+        ],
+        [
+          -6,
+          2
+        ]
+      ],
+      "best_50_80": 0,
+      "vector_units": "mas/year, no parallax, 2 mas/yr grid in each direction. Count-only comparison at 0.25 arcsec. Control angles correlated.",
+      "median_refined_offset_arcsec": 0.10916572950627904
+    },
+    "compactness": {
+      "accepted": 34,
+      "median_as": 0.08792787291166496,
+      "fixed_unmasked": 42,
+      "co_unmasked": 0,
+      "slope": {
+        "nights": 34,
+        "east": 1.576853635000784,
+        "north": 4.153561226199982,
+        "total": 4.4428074734346845,
+        "shift50": 3.654120878266144,
+        "shift100": 7.308241756532288,
+        "median_residual_mas": 61.61325698246884,
+        "max_parallax_term_mas": 0.0
+      },
+      "control_pass": 5,
+      "max_angle_count": 4,
+      "detectors": {
+        "DET1.CHIP12": 18,
+        "DET1.CHIP9": 16
+      },
+      "by_year": {
+        "2011": 3,
+        "2012": 16,
+        "2013": 9,
+        "2014": 5,
+        "2018": 1
+      }
+    },
+    "source_tables": {
+      "main": {
+        "sources": 15,
+        "sources_with_epochs": 15,
+        "nearest_source": 1.6851187378970751,
+        "rows": 1324,
+        "nearest_epoch": 1.3926353188082574,
+        "raw25": 0,
+        "distinct25": 0,
+        "distinct35": 0,
+        "unshared35": 0
+      },
+      "reject": {
+        "sources": 169,
+        "sources_with_epochs": 169,
+        "nearest_source": 0.5752153956477242,
+        "rows": 5384,
+        "nearest_epoch": 0.10976472370572832,
+        "raw25": 8,
+        "distinct25": 3,
+        "distinct35": 8,
+        "unshared35": 2
+      },
+      "lists": {
+        "tables": 295,
+        "rows": 81065,
+        "min_refs": 23,
+        "nights": 158,
+        "start": "2009-10-24T00:05:58.087",
+        "end": "2019-09-05T02:29:30.403",
+        "names": 264,
+        "bands": {
+          "Ks": 231,
+          "Y": 8,
+          "Z": 7,
+          "H": 18,
+          "J": 31
+        },
+        "products": {
+          "tile": 224,
+          "pawprint": 71
+        },
+        "med68": 0.06546312939817724,
+        "test": {
+          "raw_sep": [
+            0,
+            1,
+            2
+          ],
+          "registered_sep": [
+            1,
+            1,
+            3
+          ],
+          "comoving_sep": [
+            2,
+            5,
+            11
+          ]
+        }
+      },
+      "VVV_CAT_V2": {
+        "sources": 10,
+        "nearest": 1.5177583604687015
+      },
+      "VVV_bandMergedSourceCat_V3": {
+        "sources": 29,
+        "nearest": 1.3746985967196985
+      }
+    }
+  },
+  "limitations": [
+    "Bright primary contamination and blending",
+    "Shared catalog assignments",
+    "Conditional distances depend on assumed radius and atmosphere",
+    "No measured parallax for the candidate"
+  ],
+  "issue": "https://github.com/Klauscreates/roman-1054-wfi02-4116/issues/1"
+}

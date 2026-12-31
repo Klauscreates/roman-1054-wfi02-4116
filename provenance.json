@@ -1,0 +1,366 @@
+[
+  {
+    "i": 0,
+    "dataset": "r0105401002001001002_0002_wfi02_f146",
+    "utc": "2026-09-15T22:13:08.053",
+    "roll": 270.4030376350477,
+    "detector": "WFI02",
+    "band": "F146",
+    "l2_sha256": "5453d9fbd549e200c6539669b9a2438ee4f7639070046cb18117570d85d3fe87",
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105401002001001002_0002_wfi02_f146_cal.asdf",
+    "cal_etag": "\"a1350f767c64d979364fd99ae4347ba9\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105401002001001002_0002_wfi02_f146_uncal.asdf",
+    "raw_etag": "\"fbf217d8914dd0c8383b86c7e89c6b73-25\"",
+    "saturation": "roman_wfi_saturation_0066.asdf",
+    "raw_sample": {
+      "file": "24296_A.npz",
+      "sha256": "216e6bb05f5765fee41b59417745c70769b016539cd59222cdeb72b5202338c9",
+      "origin_L2": [
+        1672,
+        31
+      ],
+      "target": [
+        192.7684372286992,
+        192.794440251188
+      ]
+    },
+    "cal_xy": [
+      1864.7684372286992,
+      223.794440251188
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  },
+  {
+    "i": 1,
+    "dataset": "r0105401002001001008_0002_wfi02_f146",
+    "utc": "2026-09-15T22:33:02.003",
+    "roll": 270.40310969567435,
+    "detector": "WFI02",
+    "band": "F146",
+    "l2_sha256": "cd0a406359d9452f1984b12061b484bbee1f32c305a9d2d1a97c1446e815cf22",
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105401002001001008_0002_wfi02_f146_cal.asdf",
+    "cal_etag": "\"8d55832ffc28f4fff09b253e43986a62\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105401002001001008_0002_wfi02_f146_uncal.asdf",
+    "raw_etag": "\"c2feb8952068b0cd0f9023685c687a49-25\"",
+    "saturation": "roman_wfi_saturation_0066.asdf",
+    "raw_sample": {
+      "file": "24296_B.npz",
+      "sha256": "fa1dff6c2532c10b37449fe2e0e70cd23d2b3f7ae4c9574af41f15e945160d54",
+      "origin_L2": [
+        1677,
+        29
+      ],
+      "target": [
+        193.24333679702931,
+        193.31613742876038
+      ]
+    },
+    "cal_xy": [
+      1870.2433367970293,
+      222.31613742876038
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  },
+  {
+    "i": 2,
+    "dataset": "r0105402002001002026_0004_wfi03_f146",
+    "utc": "2026-09-29T23:18:42.291",
+    "roll": 270.38721059724196,
+    "detector": "WFI03",
+    "band": "F146",
+    "l2_sha256": "da4962c5004c05198fb276e3a66aebd5fc279fc000cb5b5bb9042dc8d8369dd7",
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105402002001002026_0004_wfi03_f146_cal.asdf",
+    "cal_etag": "\"f94d7c0f9fc8f62a765c05c8e55b1eba\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105402002001002026_0004_wfi03_f146_uncal.asdf",
+    "raw_etag": "\"9a2ee721ee13fd78a1f69c7d26b3aec5-25\"",
+    "saturation": "roman_wfi_saturation_0060.asdf",
+    "raw_sample": {
+      "file": "24296_B.npz",
+      "sha256": "7ee611aee70b52f6b20b14ef8392574af0a2cfa2405ea6578175964ca774a36d",
+      "origin_L2": [
+        2035,
+        2783
+      ],
+      "target": [
+        192.9349546420599,
+        192.98465799070027
+      ]
+    },
+    "cal_xy": [
+      2227.93495464206,
+      2975.9846579907003
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  },
+  {
+    "i": 3,
+    "dataset": "r0105403003001001002_0002_wfi13_f062",
+    "utc": "2026-10-07T19:40:35.835",
+    "roll": 269.9356934008976,
+    "detector": "WFI13",
+    "band": "F062",
+    "l2_sha256": "b0f36a48dc361525d8e13d155ba80ff5147a723491ee37ecd705e25d217a666d",
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105403003001001002_0002_wfi13_f062_cal.asdf",
+    "cal_etag": "\"8ef4df61189b08e0b9068ec22cdad56d\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105403003001001002_0002_wfi13_f062_uncal.asdf",
+    "raw_etag": "\"e840013a2436ec7ff1b74935cd948ae8-21\"",
+    "saturation": "roman_wfi_saturation_0065.asdf",
+    "raw_sample": {
+      "file": "24296_B.npz",
+      "sha256": "db059b9f3ab62392cc4b0615b8f94d1d4c71cecdfa793d2cccfd79c12e1caec7",
+      "origin_L2": [
+        1156,
+        371
+      ],
+      "target": [
+        193.0163055447524,
+        192.85903907172042
+      ]
+    },
+    "cal_xy": [
+      1349.0163055447524,
+      563.8590390717204
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  },
+  {
+    "i": 4,
+    "dataset": "r0105403009001001002_0002_wfi13_f213",
+    "utc": "2026-10-08T00:38:55.367",
+    "roll": 269.935694554825,
+    "detector": "WFI13",
+    "band": "F213",
+    "l2_sha256": "a8ccf8d6370dde84fdcd6c9808b3ee8dfcad892fe29f83e39f6ce8ab1765abcd",
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105403009001001002_0002_wfi13_f213_cal.asdf",
+    "cal_etag": "\"3f5a77fbae2a7ddbf32c6b4c4c383524\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105403009001001002_0002_wfi13_f213_uncal.asdf",
+    "raw_etag": "\"6dbf6be43d8700219a6ab814e7f6f257-21\"",
+    "saturation": "roman_wfi_saturation_0065.asdf",
+    "raw_sample": {
+      "file": "24296_B.npz",
+      "sha256": "2a45dbdc2eeb97f77e91a0dd1f540d9a1e2341204f0695261dcb98016dd0a3cd",
+      "origin_L2": [
+        1155,
+        371
+      ],
+      "target": [
+        193.34692790715803,
+        193.1050237315735
+      ]
+    },
+    "cal_xy": [
+      1348.346927907158,
+      564.1050237315735
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  },
+  {
+    "i": 5,
+    "dataset": "r0105404007001001002_0002_wfi13_f158",
+    "utc": "2026-10-12T05:59:09.651",
+    "roll": 269.9658735646962,
+    "detector": "WFI13",
+    "band": "F158",
+    "l2_sha256": "5319974b60bf8ea7a9f991c414c882a2b4cdfadc30e0bc320ef211fb65668bcf",
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105404007001001002_0002_wfi13_f158_cal.asdf",
+    "cal_etag": "\"04ddafb3fefe7dd503ed612820167d25\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105404007001001002_0002_wfi13_f158_uncal.asdf",
+    "raw_etag": "\"4bb6bcedaa520e811310b92d2916077d-21\"",
+    "saturation": "roman_wfi_saturation_0065.asdf",
+    "raw_sample": {
+      "file": "24296_B.npz",
+      "sha256": "1e5441161edbf2ef6548e674635eb30ada6ce98c7f2481171519a748dd024c3c",
+      "origin_L2": [
+        3399,
+        707
+      ],
+      "target": [
+        192.9217777003123,
+        192.93814339265396
+      ]
+    },
+    "cal_xy": [
+      3591.9217777003123,
+      899.938143392654
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  },
+  {
+    "i": 6,
+    "dataset": "r0105401002001002002_0002_wfi02_f087",
+    "utc": "2026-09-15T23:52:44.049",
+    "roll": 270.4030707040081,
+    "detector": "WFI02",
+    "band": "F087",
+    "l2_sha256": "ebcc6d491685b0c13c22a816be489ef6e0d398fe17cb074569eac3f70801c6af",
+    "shift": [
+      0.4518080755714351,
+      -1.2576789556378145
+    ],
+    "references": 59,
+    "scatter_pix": 0.605481310162012,
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105401002001002002_0002_wfi02_f087_cal.asdf",
+    "cal_etag": "\"629a16f16258af9319cfe280811f0675\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105401002001002002_0002_wfi02_f087_uncal.asdf",
+    "raw_etag": "\"8cdbea0ef0bf43530c294d6ccc83733d-25\"",
+    "saturation": "roman_wfi_saturation_0066.asdf",
+    "raw_sample": {
+      "file": "24296_B.npz",
+      "sha256": "c9629c1617b073da2d8f8e6b0cbb3eda3742e3c2e6ddfe1ed6e99878f0a77e7d",
+      "origin_L2": [
+        1671,
+        31
+      ],
+      "target": [
+        193.21224917470204,
+        192.86687628140362
+      ]
+    },
+    "cal_xy": [
+      1864.212249174702,
+      223.86687628140362
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  },
+  {
+    "i": 7,
+    "dataset": "r0105404005001001002_0002_wfi13_f106",
+    "utc": "2026-10-12T00:37:30.651",
+    "roll": 269.9658628877299,
+    "detector": "WFI13",
+    "band": "F106",
+    "l2_sha256": "3781bfae3fd29d1635bf694ba7e2bb2becb03f9e180dc3cab467f80e0c7754c2",
+    "shift": [
+      -0.2592402069489719,
+      -0.17948403934176227
+    ],
+    "references": 82,
+    "scatter_pix": 0.6684447669061909,
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105404005001001002_0002_wfi13_f106_cal.asdf",
+    "cal_etag": "\"d2f603e3a10ef6aeeeaaf070f72773ee\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105404005001001002_0002_wfi13_f106_uncal.asdf",
+    "raw_etag": "\"76e3469b3cd06fc46e5094517725fc75-21\"",
+    "saturation": "roman_wfi_saturation_0065.asdf",
+    "raw_sample": {
+      "file": "24296_B.npz",
+      "sha256": "d2685261e4f5835c52c6e8b87a53d1a79cf6eb1c4f396cf6a02fe87a24645c6c",
+      "origin_L2": [
+        3399,
+        707
+      ],
+      "target": [
+        193.02409108146912,
+        192.820348605989
+      ]
+    },
+    "cal_xy": [
+      3592.024091081469,
+      899.820348605989
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  },
+  {
+    "i": 8,
+    "dataset": "r0105404006001001002_0002_wfi13_f129",
+    "utc": "2026-10-12T03:30:51.649",
+    "roll": 269.9658655616323,
+    "detector": "WFI13",
+    "band": "F129",
+    "l2_sha256": "f477ad03ddd790d27ed9fd1987c4c68d5152f79d5941f0a40e237912edb7a171",
+    "shift": [
+      -0.04764338226570608,
+      -0.214166198393535
+    ],
+    "references": 86,
+    "scatter_pix": 0.6676210490188101,
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105404006001001002_0002_wfi13_f129_cal.asdf",
+    "cal_etag": "\"6aa135c0d70554d6a361556ef79ab33c\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105404006001001002_0002_wfi13_f129_uncal.asdf",
+    "raw_etag": "\"ae8e785475e7deef62517ea2e18017f9-21\"",
+    "saturation": "roman_wfi_saturation_0065.asdf",
+    "raw_sample": {
+      "file": "24296_B.npz",
+      "sha256": "05130028200f3bdfde43d49d76decb0dd33437095e472ed86cf924fd83faa74a",
+      "origin_L2": [
+        3399,
+        707
+      ],
+      "target": [
+        192.92756224529967,
+        193.06743582045988
+      ]
+    },
+    "cal_xy": [
+      3591.9275622452997,
+      900.0674358204599
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  },
+  {
+    "i": 9,
+    "dataset": "r0105403008001001002_0002_wfi13_f184",
+    "utc": "2026-10-07T22:09:33.385",
+    "roll": 269.9356915351816,
+    "detector": "WFI13",
+    "band": "F184",
+    "l2_sha256": "1e11b796584ac3167695d61122f5cb329fed423a0242abff08cb344fcea1bf2a",
+    "shift": [
+      -0.029404081196435783,
+      -0.1724928532117853
+    ],
+    "references": 76,
+    "scatter_pix": 0.5672269329901496,
+    "cal": "https://stpubdata.s3.amazonaws.com/roman/public/1054/L2/r0105403008001001002_0002_wfi13_f184_cal.asdf",
+    "cal_etag": "\"efd9c1c6f6b097e56d3d0749e5b1b236\"",
+    "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105403008001001002_0002_wfi13_f184_uncal.asdf",
+    "raw_etag": "\"27f492c80e8f76ee4ac5e320b3468d7f-21\"",
+    "saturation": "roman_wfi_saturation_0065.asdf",
+    "raw_sample": {
+      "file": "24296_B.npz",
+      "sha256": "febae43c2ee9735fb15a563e4904294b49bbeef8b6dbb5448a18adb019376e17",
+      "origin_L2": [
+        1155,
+        371
+      ],
+      "target": [
+        193.3595639426694,
+        193.09029568986261
+      ]
+    },
+    "cal_xy": [
+      1348.3595639426694,
+      564.0902956898626
+    ],
+    "first_read": [
+      1
+    ],
+    "frame_time_s": 3.16247
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "i": 10,
+  "band": "F087",
+  "dataset": "r0105402002001005002_0004_wfi03_f087",
+  "utc": "2026-09-30T02:14:27.054",
+  "raw": "https://mast.stsci.edu/search/roman_wfi/api/v0.1/retrieve_product?product_name=r0105402002001005002_0004_wfi03_f087_uncal.asdf",
+  "raw_etag": "\"e0f09d620d79246965b687dbb8e0d7e6-25\"",
+  "saturation": "roman_wfi_saturation_0060.asdf",
+  "frame_time_s": 3.16247,
+  "l2_sha256": "e8d8aa20d7d3aa7a5eeead034849e785d79fb7d867df3b4dcc2323196671f0ce",
+  "raw_sample": {
+    "origin_L2": [
+      2032,
+      2781
+    ],
+    "file": "24296_B.npz",
+    "sha256": "3af1a9d6cd098cf16d97de0b1914a45e2f9190c2c6834532036b7c403a1997bd"
+  }
+}

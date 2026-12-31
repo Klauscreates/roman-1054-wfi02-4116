@@ -1,0 +1,63 @@
+{
+  "requested": 76,
+  "dates": 76,
+  "first": "2011-05-18",
+  "last": "2018-08-29",
+  "fixed": 42,
+  "co": 0,
+  "controls_median": 0.0,
+  "controls_max": 6,
+  "max_angle": 180,
+  "control_hits": 12,
+  "control_n": 2508,
+  "median_reg": 0.03830728456316036,
+  "min_refs": 275,
+  "max_reg": 0.06536272255268812,
+  "hits35": 43,
+  "best": 43,
+  "maxima": [
+    [
+      -6,
+      -4
+    ],
+    [
+      -10,
+      -2
+    ],
+    [
+      -8,
+      -2
+    ],
+    [
+      -6,
+      -2
+    ],
+    [
+      -4,
+      -2
+    ],
+    [
+      -10,
+      0
+    ],
+    [
+      -8,
+      0
+    ],
+    [
+      -6,
+      0
+    ],
+    [
+      -8,
+      2
+    ],
+    [
+      -6,
+      2
+    ]
+  ],
+  "best_50_80": 0,
+  "vector_units": "mas/year, no parallax, 2 mas/yr grid in each direction. Count-only comparison at 0.25 arcsec. Control angles correlated.",
+  "median_refined_offset_arcsec": 0.10916572950627904
+}

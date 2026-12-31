@@ -1,0 +1,29 @@
+{
+  "accepted": 34,
+  "median_as": 0.08792787291166496,
+  "fixed_unmasked": 42,
+  "co_unmasked": 0,
+  "slope": {
+    "nights": 34,
+    "east": 1.576853635000784,
+    "north": 4.153561226199982,
+    "total": 4.4428074734346845,
+    "shift50": 3.654120878266144,
+    "shift100": 7.308241756532288,
+    "median_residual_mas": 61.61325698246884,
+    "max_parallax_term_mas": 0.0
+  },
+  "control_pass": 5,
+  "max_angle_count": 4,
+  "detectors": {
+    "DET1.CHIP12": 18,
+    "DET1.CHIP9": 16
+  },
+  "by_year": {
+    "2011": 3,
+    "2012": 16,
+    "2013": 9,
+    "2014": 5,
+    "2018": 1
+  }
+}

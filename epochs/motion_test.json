@@ -1,0 +1,45 @@
+{
+  "reference": "2026-09-15T22:13:08.053",
+  "description": "Slopes in mas/yr anchored at Roman. Centered searches favor low motion. Not a parallax fit, limit, or posterior.",
+  "sample": 10,
+  "median_arcsec": 0.0673873414025572,
+  "selected": {
+    "nights": 9,
+    "east": 1.2820450766221656,
+    "north": 2.20158442001074,
+    "total": 2.547668254880364,
+    "shift50": 3.5444795294071607,
+    "shift100": 7.088959058814321,
+    "median_residual_mas": 54.819691831221334,
+    "max_parallax_term_mas": 0.0
+  },
+  "leave_one_out": [
+    2.3387932912477822,
+    2.804295861605884
+  ],
+  "including_failed_centered": {
+    "nights": 14,
+    "east": 0.7923238758682758,
+    "north": 3.7428707201056564,
+    "total": 3.825814730445681,
+    "shift50": 3.7013039672137227,
+    "shift100": 7.402607934427445,
+    "median_residual_mas": 63.12014595115214,
+    "max_parallax_term_mas": 0.0
+  },
+  "first_mjd": 55309.24788689,
+  "dwarf": {
+    "score": 1.3888742400196108,
+    "A1": 0.15000000000000002,
+    "pc_per_Rsun": 666.3663553999274,
+    "at_8000pc_Rsun": 12.005408038943845,
+    "at_100pc_Rsun": 0.15006760048679807
+  },
+  "giant": {
+    "score": 1.7461214091935107,
+    "A1": 1.1500000000000001,
+    "pc_per_Rsun": 1182.4951793614189,
+    "at_8000pc_Rsun": 6.765355275545587,
+    "at_100pc_Rsun": 0.08456694094431984
+  }
+}
