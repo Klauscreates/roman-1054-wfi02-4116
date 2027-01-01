@@ -1,0 +1,17 @@
+<section id="nights" aria-labelledby="viewer-title">
+<div class="sky">
+<canvas id="sky" width="690" height="690" aria-label="VISTA infrared cutout with reference and co-moving locations"></canvas>
+<div class="key"><span class="mint">○ Fixed</span><span class="gold">◌ Co-moving</span><span>+ HD 162720</span></div>
+</div>
+<div class="controls">
+<div class="kicker">VISTA &nbsp; / &nbsp; K<sub>s</sub> infrared</div>
+<h2 id="viewer-title">Explore all 76 nights</h2>
+<div class="line"><button id="prev" type="button" aria-label="Previous night">←</button><div><b id="date"></b><small id="seq"></small></div><button id="next" type="button" aria-label="Next night">→</button></div>
+<input id="night" type="range" aria-label="Observation night" min="1" max="76" step="1" value="1">
+<div class="scratch"><span>May 2011</span><span>Aug 2018</span></div>
+<p id="result" aria-live="polite"></p>
+<div id="metrics"></div>
+<label class="masks"><input id="guide" type="checkbox" checked> Show predicted positions</label>
+</div>
+<div class="readout">One observation per date, in time order. Each 0.25″ ring shows a prediction. The white cross marks the bright star. Dark centers reflect saturation. North is up, east is left. The field spans 7″. The labels use the original measurements.</div>
+</section>
