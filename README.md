@@ -1,11 +1,11 @@
 # Roman 1054 · WFI02-4116
 
 **An infrared candidate near HD 162720**  
-[Candidate record](CANDIDATE.md) · [Open investigation](https://github.com/Klauscreates/roman-1054-wfi02-4116/issues/1) · [Download interactive report](https://github.com/Klauscreates/roman-1054-wfi02-4116/releases/download/v1.0.0/WFI02-4116-report.html) · [Data and code](https://github.com/Klauscreates/roman-1054-wfi02-4116/releases/tag/v1.0.0)
+**[Open the interactive report ↗](https://klauscreates.github.io/roman-1054-wfi02-4116/)** · [Candidate record](CANDIDATE.md) · [Open investigation](https://github.com/Klauscreates/roman-1054-wfi02-4116/issues/1) · [Data and code](https://github.com/Klauscreates/roman-1054-wfi02-4116/releases/tag/v1.0.0)
 
 Does this faint peak move with the bright star beside it? The VISTA images favor a separate field source. Its catalog identity, distance and stellar type remain unresolved.
 
-![Three VISTA images of the field with fixed and co-moving positions marked](epochs/positives.png)
+[![Explore the 76-night viewer in the interactive report](docs/vista-comparison.png)](https://klauscreates.github.io/roman-1054-wfi02-4116/)
 
 The cyan circle marks the sky position measured in the Roman analysis. The dashed circle shows where the peak should be if it moved alongside HD 162720 at a constant relative position. The white cross marks HD 162720. North is up and east is left.
 
@@ -22,7 +22,7 @@ The observations are affected by glare, saturation and crowding. These counts me
 
 ## Explore the investigation
 
-1. Download the [interactive report](https://github.com/Klauscreates/roman-1054-wfi02-4116/releases/download/v1.0.0/WFI02-4116-report.html) and open it in a browser. Adjust the assumed stellar radii and inspect the image comparisons. The figures and controls work offline. Table links use GitHub.
+1. [Explore the interactive report](https://klauscreates.github.io/roman-1054-wfi02-4116/) in a browser. Step through all 76 nights, toggle the predicted positions and adjust the assumed stellar radii. No installation or sign-in is required. A [downloadable report](https://github.com/Klauscreates/roman-1054-wfi02-4116/releases/download/v1.0.0/WFI02-4116-report.html) preserves the original offline analysis.
 2. Read the [candidate record](CANDIDATE.md) for the position, survey checks and competing explanations. The same record is available as [JSON](candidate.json).
 3. Follow the [reproduction guide](REPRODUCE.md) to run the checks from the preserved data. The release includes all three stages of the investigation.
 4. Track the missing evidence in [issue #1](https://github.com/Klauscreates/roman-1054-wfi02-4116/issues/1).

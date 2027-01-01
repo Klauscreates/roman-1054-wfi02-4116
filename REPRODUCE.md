@@ -1,5 +1,7 @@
 # Reproducing the investigation
 
+[View the interactive report online](https://klauscreates.github.io/roman-1054-wfi02-4116/) to inspect the observations directly. The instructions below cover the offline analysis.
+
 The [v1.0.0 release](https://github.com/Klauscreates/roman-1054-wfi02-4116/releases/tag/v1.0.0) provides the fixed data used for each analysis. The Git tree keeps the analysis code, selected tables and plots for review. Use the release bundles for execution because they also contain the FITS cutouts, local reference catalogs and model arrays.
 
 ## Latest analysis

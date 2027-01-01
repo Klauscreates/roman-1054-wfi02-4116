@@ -1,6 +1,6 @@
 # WFI02-4116 · Candidate record
 
-**Open for independent validation** · [Follow-up issue](https://github.com/Klauscreates/roman-1054-wfi02-4116/issues/1) · [Machine-readable record](candidate.json)
+**Open for independent validation** · [Interactive report](https://klauscreates.github.io/roman-1054-wfi02-4116/) · [Follow-up issue](https://github.com/Klauscreates/roman-1054-wfi02-4116/issues/1) · [Machine-readable record](candidate.json)
 
 | Field | Value |
 | --- | --- |
